@@ -1,0 +1,4 @@
+cd "/Users/yelenareznikova/Documents/New project"
+git init
+git add .
+git commit -m "Initial DayFit MVP"
